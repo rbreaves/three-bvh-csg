@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "project_id": "github.com/rbreaves/three-bvh-csg",
+  "name": "three-bvh-csg",
+  "stages": [
+    "backlog",
+    "next",
+    "in_progress",
+    "testing",
+    "done"
+  ],
+  "qa": "optional"
+}
